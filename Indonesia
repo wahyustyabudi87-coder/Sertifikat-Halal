@@ -1,0 +1,108 @@
+/* Menambahkan font dari Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fafafa;
+    color: #333;
+}
+
+h1, h2 {
+    color: #007bff;
+}
+
+.cta-button {
+    background-color: #28a745; /* Warna hijau untuk tombol */
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    font-size: 18px;
+    border-radius: 5px;
+}
+
+.cta-button:hover {
+    background-color: #218838;
+}
+.hero {
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 100px 20px;
+    color: white;
+}
+header nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 10px;
+}
+
+header nav ul li {
+    margin: 0 20px;
+}
+
+header nav ul li a {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    padding: 10px;
+    transition: background-color 0.3s ease;
+}
+
+header nav ul li a:hover {
+    background-color: #007bff;
+    border-radius: 5px;
+}
+.cta-button {
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: scale(1.1);
+    background-color: #218838;
+}
+<section id="register">
+    <h2>Pendaftaran Program Halal</h2>
+    <form action="submit_form.php" method="POST">
+        <label for="name">Nama Usaha</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="product">Nama Produk</label>
+        <input type="text" id="product" name="product" required>
+
+        <label for="phone">Nomor Telepon</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <button type="submit" class="cta-button">Daftar Sekarang</button>
+    </form>
+</section>
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    header nav ul {
+        flex-direction: column;
+        margin-top: 20px;
+    }
+
+    header nav ul li {
+        margin: 10px 0;
+    }
+}
+<section id="map">
+    <h2>Lokasi Kami</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=..." width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</section>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Program sertifikasi halal gratis untuk UMKM dan produsen makanan/minuman. Dapatkan sertifikat halal untuk produk Anda.">
+    <meta name="keywords" content="sertifikasi halal, UMKM, produk halal, halal 2026">
+    <title>Program Sertifikasi Halal Gratis | LSH ISNU Jawa Timur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
